@@ -1,0 +1,18 @@
+{
+  "packages": [
+    {
+      "name": "uzdoom-nx2",
+      "title": "UZDoom-NX2",
+      "author": "DidierSardine",
+      "description": "UZDoom source port for Switch 2 with mod support. Ships with Freedoom; bring your own commercial IWADs and mods.",
+      "icon": "https://github.com/DidierSardine.png",
+      "url": "https://github.com/DidierSardine/UZDoom-NX2",
+      "release": "latest",
+      "assetTemplate": "UZDoom-NX2-{version}.zip",
+      "stripPrefix": "switch/uzdoom-nx2/",
+      "target": "sdmc:/switch/uzdoom-nx2",
+      "marker": "sdmc:/switch/uzdoom-nx2/uzdoom-nx2.nro",
+      "category": "game"
+    }
+  ]
+}

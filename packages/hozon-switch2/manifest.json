@@ -1,0 +1,17 @@
+{
+  "packages": [
+    {
+      "name": "hozon-switch2",
+      "title": "Hozon",
+      "author": "theOcarinaGuy",
+      "description": "Save backup and sync tool for Switch 2. Syncs game saves over the local network with the Hozon companion server on a PC.",
+      "icon": "https://github.com/theOcarinaGuy.png",
+      "url": "https://github.com/theOcarinaGuy/hozon-switch2",
+      "release": "latest",
+      "asset": "hozon.nro",
+      "target": "sdmc:/switch/hozon",
+      "marker": "sdmc:/switch/hozon/hozon.nro",
+      "category": "uti"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "packages": [
+    {
+      "name": "jetpackjoyride-nx2",
+      "title": "Jetpack Joyride",
+      "author": "githubuser77777",
+      "description": "Unofficial Switch 2 wrapper for Jetpack Joyride. Requires the Android ARM64 library and matching asset pack from your own copy of version 1.104.1.",
+      "icon": "https://raw.githubusercontent.com/githubuser77777/jetpackjoyride_nx2/HEAD/extras/banner.png",
+      "url": "https://github.com/githubuser77777/jetpackjoyride_nx2",
+      "release": "latest",
+      "asset": "jetpackjoyride_nx.nro",
+      "target": "sdmc:/switch/jetpackjoyride_nx",
+      "marker": "sdmc:/switch/jetpackjoyride_nx/jetpackjoyride_nx.nro",
+      "category": "game"
+    }
+  ]
+}

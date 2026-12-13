@@ -1,0 +1,17 @@
+{
+  "packages": [
+    {
+      "name": "milkytrackernx2",
+      "title": "MilkyTrackerNX2",
+      "author": "Lucaspec72",
+      "description": "Switch 2 port of MilkyTrackerNX, a music tracker for opening and editing module files.",
+      "icon": "https://github.com/Lucaspec72.png",
+      "url": "https://github.com/Lucaspec72/MilkyTrackerNX2",
+      "release": "latest",
+      "asset": "MilkyTrackerNX2.nro",
+      "target": "sdmc:/switch/MilkyTrackerNX2",
+      "marker": "sdmc:/switch/MilkyTrackerNX2/MilkyTrackerNX2.nro",
+      "category": "app"
+    }
+  ]
+}

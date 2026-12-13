@@ -1,0 +1,22 @@
+{
+  "packages": [
+    {
+      "name": "zeton",
+      "title": "Žeton",
+      "author": "slobodan-rs",
+      "description": "Emulator frontend with a console-style menu and box art, running modified RetroArch cores. Put games in sdmc:/roms/<system>/.",
+      "icon": "https://github.com/slobodan-rs.png",
+      "url": "https://github.com/slobodan-rs/zeton",
+      "release": "latest",
+      "asset": "-switch2.zip",
+      "target": "sdmc:/",
+      "allowUnsafeTarget": true,
+      "extractOnly": [
+        "switch/zeton.nro",
+        "zeton/"
+      ],
+      "marker": "sdmc:/switch/zeton.nro",
+      "category": "app"
+    }
+  ]
+}

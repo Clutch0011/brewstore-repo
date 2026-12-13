@@ -1,0 +1,18 @@
+{
+  "packages": [
+    {
+      "name": "ounce-the-spire-2",
+      "title": "Slay the Spire 2",
+      "author": "asuasu",
+      "description": "Experimental Slay the Spire 2 port for Switch 2. Requires your own game data: copy the .pck and data files into /switch/sts2/ as the README describes.",
+      "icon": "https://raw.githubusercontent.com/asuasu/ounce-the-spire-2/HEAD/assets/sts2-icon.jpg",
+      "url": "https://github.com/asuasu/ounce-the-spire-2",
+      "release": "latest",
+      "assetTemplate": "ots2-{version}.zip",
+      "stripPrefix": "sts2-switch2/",
+      "target": "sdmc:/switch/sts2",
+      "marker": "sdmc:/switch/sts2/STS2.nro",
+      "category": "game"
+    }
+  ]
+}

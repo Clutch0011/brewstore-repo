@@ -1,0 +1,18 @@
+{
+  "packages": [
+    {
+      "name": "lost-odyssey-recomp",
+      "title": "Lost Odyssey Recomp",
+      "author": "Jorsall1",
+      "description": "Native Xbox 360 recompilation of Lost Odyssey for Switch 2 (kaiHEN). Requires your own Xbox 360 discs.",
+      "icon": "https://github.com/Jorsall1.png",
+      "url": "https://github.com/Jorsall1/LostOdysseyRecomp",
+      "release": "latest",
+      "assetTemplate": "LostOdysseyRecomp-Switch2-{release_tag}.zip",
+      "stripPrefix": "switch/LostOdysseyRecomp/",
+      "target": "sdmc:/switch/LostOdysseyRecomp",
+      "marker": "sdmc:/switch/LostOdysseyRecomp/LostOdysseyRecomp.nro",
+      "category": "game"
+    }
+  ]
+}

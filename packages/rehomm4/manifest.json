@@ -1,0 +1,16 @@
+{
+  "packages": [
+    {
+      "name": "rehomm4",
+      "title": "ReHoMM4",
+      "author": "evilHazzarD",
+      "description": "Native Heroes of Might and Magic IV engine, including both expansions. Requires your own game data.",
+      "icon": "https://raw.githubusercontent.com/evilHazzarD/ReHoMM4/HEAD/assets/icon/rehomm4.png",
+      "url": "https://github.com/evilHazzarD/ReHoMM4",
+      "release": "latest",
+      "asset": "-switch2.nro",
+      "target": "sdmc:/switch/ReHoMM4",
+      "category": "game"
+    }
+  ]
+}

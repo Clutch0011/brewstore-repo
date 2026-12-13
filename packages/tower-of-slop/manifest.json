@@ -1,0 +1,18 @@
+{
+  "packages": [
+    {
+      "name": "tower-of-slop",
+      "title": "Tower of Slop",
+      "author": "oracleofseasons",
+      "description": "SDL3 engine reimplementation of Askiisoft's Tower of Heaven. Requires the original Windows game data.",
+      "icon": "https://github.com/oracleofseasons.png",
+      "url": "https://github.com/oracleofseasons/tower-of-slop",
+      "release": "latest",
+      "asset": "tower-of-slop-switch2.zip",
+      "stripPrefix": "switch/toh/",
+      "target": "sdmc:/switch/toh",
+      "marker": "sdmc:/switch/toh/toh.nro",
+      "category": "game"
+    }
+  ]
+}

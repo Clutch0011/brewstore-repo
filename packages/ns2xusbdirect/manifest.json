@@ -1,0 +1,18 @@
+{
+  "packages": [
+    {
+      "name": "ns2xusbdirect",
+      "title": "NS2xUSBDirect",
+      "author": "blueshockz47",
+      "description": "Native USB file transfer for Switch 2: direct microSD Express access from a computer over USB-C and MTP.",
+      "icon": "https://github.com/blueshockz47.png",
+      "url": "https://github.com/blueshockz47/NS2xUSBDirect",
+      "release": "latest",
+      "assetTemplate": "NS2xUSBDirect-{release_tag}.zip",
+      "stripPrefix": "switch/NS2xUSBDirect/",
+      "target": "sdmc:/switch/NS2xUSBDirect",
+      "marker": "sdmc:/switch/NS2xUSBDirect/NS2xUSBDirect.nro",
+      "category": "uti"
+    }
+  ]
+}

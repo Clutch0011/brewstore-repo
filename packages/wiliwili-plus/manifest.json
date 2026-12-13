@@ -1,0 +1,17 @@
+{
+  "packages": [
+    {
+      "name": "wiliwili-plus",
+      "title": "wiliwili-plus",
+      "author": "thedavidweng",
+      "description": "Third-party Bilibili video client for Switch 2 with on-screen comments, multiple CDN options, and touch and controller input.",
+      "icon": "https://raw.githubusercontent.com/thedavidweng/wiliwili-plus/HEAD/resources/icon/icon.jpg",
+      "url": "https://github.com/thedavidweng/wiliwili-plus",
+      "release": "latest",
+      "asset": "wiliwili-plus.nro",
+      "target": "sdmc:/switch/wiliwili-plus",
+      "marker": "sdmc:/switch/wiliwili-plus/wiliwili-plus.nro",
+      "category": "app"
+    }
+  ]
+}
